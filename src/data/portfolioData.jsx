@@ -134,7 +134,7 @@ const PROJECT_LIST = [
   {
     id: 11,
     name: 'Sessio',
-    description: 'Sistema de agendamento para clínicas de psicologia com NestJS, PostgreSQL e React. Equipe com papéis, agenda semanal por psicólogo e sala, sessões recorrentes e lembrete automático com link para o paciente confirmar ou cancelar sem login. Conflitos de horário são barrados pelo próprio banco, inclusive em reservas simultâneas. Prontuário visível só para o psicólogo autor, cifrado com AES-256-GCM e auditado. 144 testes, e2e com Postgres real e demo ao vivo com login de um clique.',
+    description: 'Sistema de agendamento para clínicas de psicologia com NestJS, PostgreSQL e React. Equipe com papéis, agenda semanal por psicólogo e sala, sessões recorrentes e lembrete automático com link para o paciente confirmar ou cancelar sem login. Conflitos de horário são barrados pelo próprio banco, inclusive em reservas simultâneas. Prontuário visível só para o psicólogo autor, cifrado com AES-256-GCM e auditado. Demo ao vivo com login de um clique.',
     image: '/img/sessio.png',
     imageAlt: 'Sessio',
     liveUrl: 'https://sessio-project.vercel.app/',
