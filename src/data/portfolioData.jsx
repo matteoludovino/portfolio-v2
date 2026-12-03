@@ -147,7 +147,7 @@ const PROJECT_LIST = [
     description: 'Mini-ERP para lojas de roupa e calçados com Django, PostgreSQL e React. Produtos em grade tamanho × cor, várias lojas e depósito, compras, transferências e inventário cego que não apaga as vendas feitas durante a contagem. Frente de caixa com leitor de código de barras, pagamento dividido, parcelas, troco, aprovação do gerente e vale-troca. Estoque como livro-razão imutável, com custo médio e relatórios de margem. 300 testes com Postgres real, incluindo corridas entre caixas, e demo ao vivo com login de um clique.',
     image: '/img/vitre.png',
     imageAlt: 'Vitré',
-    liveUrl: 'https://arara-shelf.vercel.app/',
+    liveUrl: 'https://vitre-project.vercel.app/',
     repoUrl: 'https://github.com/matteoludovino/vitre',
     stacks: ['python', 'django', 'react', 'typescript', 'postgresql', 'docker'],
   },
