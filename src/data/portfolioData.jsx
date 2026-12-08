@@ -124,7 +124,7 @@ const PROJECT_LIST = [
   {
     id: 10,
     name: 'Raio-X Brasil API',
-    description: 'API agregadora de dados públicos brasileiros (CEP e CNPJ) desenvolvida com Python e FastAPI. Consulta seis fontes externas, em paralelo com merge campo a campo para CEP e em cadeia de fallback para CNPJ, protegendo cotas de terceiros. Conta com cache Redis com single-flight e stale-if-error, circuit breaker, rate limit por plano em Lua, autenticação por API key e validação do novo CNPJ alfanumérico. 93 testes, 95% de cobertura e demo ao vivo com Swagger.',
+    description: 'API agregadora de dados públicos brasileiros (CEP e CNPJ) desenvolvida com Python e FastAPI. Consulta seis fontes externas, em paralelo com merge campo a campo para CEP e em cadeia de fallback para CNPJ, protegendo cotas de terceiros. Conta com cache Redis com single-flight e stale-if-error, circuit breaker, rate limit por plano em Lua, autenticação por API key e validação do novo CNPJ alfanumérico. Demo ao vivo com Swagger.',
     image: '/img/raiox-brasil-api.png',
     imageAlt: 'Raio-X Brasil API',
     liveUrl: 'https://raiox-brasil-api.onrender.com/docs',
@@ -144,7 +144,7 @@ const PROJECT_LIST = [
   {
     id: 12,
     name: 'Vitré',
-    description: 'Mini-ERP para lojas de roupa e calçados com Django, PostgreSQL e React. Produtos em grade tamanho × cor, várias lojas e depósito, compras, transferências e inventário cego que não apaga as vendas feitas durante a contagem. Frente de caixa com leitor de código de barras, pagamento dividido, parcelas, troco, aprovação do gerente e vale-troca. Estoque como livro-razão imutável, com custo médio e relatórios de margem. 300 testes com Postgres real, incluindo corridas entre caixas, e demo ao vivo com login de um clique.',
+    description: 'Mini-ERP para lojas de roupa e calçados com Django, PostgreSQL e React. Produtos em grade tamanho × cor, várias lojas e depósito, compras, transferências e inventário cego que não apaga as vendas feitas durante a contagem. Frente de caixa com leitor de código de barras, pagamento dividido, parcelas, troco, aprovação do gerente e vale-troca. Estoque como livro-razão imutável, com custo médio e relatórios de margem. Demo ao vivo com login de um clique.',
     image: '/img/vitre.png',
     imageAlt: 'Vitré',
     liveUrl: 'https://vitre-project.vercel.app/',
@@ -154,7 +154,7 @@ const PROJECT_LIST = [
   {
     id: 13,
     name: 'Trato Feito',
-    description: 'Marketplace de freelas digitais com NestJS, Next.js e PostgreSQL. Clientes publicam projetos, freelancers enviam propostas com etapas, e o valor de cada etapa fica em custódia simulada até a entrega ser aprovada, num livro-razão cujas regras (soma zero, sem saldo negativo, sem edição) são garantidas pelo próprio banco. Chat em tempo real por WebSocket, avaliações duplo-cegas, busca em português sem acento e moderação com auditoria. 183 testes com Postgres real e Playwright, e demo de um clique com freelancers simulados que respondem.',
+    description: 'Marketplace de freelas digitais com NestJS, Next.js e PostgreSQL. Clientes publicam projetos, freelancers enviam propostas com etapas, e o valor de cada etapa fica em custódia simulada até a entrega ser aprovada, num livro-razão cujas regras (soma zero, sem saldo negativo, sem edição) são garantidas pelo próprio banco. Chat em tempo real por WebSocket, avaliações duplo-cegas, busca em português sem acento e moderação com auditoria. Demo de um clique com freelancers simulados que respondem.',
     image: '/img/trato-feito.png',
     imageAlt: 'Trato Feito',
     liveUrl: 'https://tratofeito-project.vercel.app/',
