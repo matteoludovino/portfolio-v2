@@ -151,6 +151,16 @@ const PROJECT_LIST = [
     repoUrl: 'https://github.com/matteoludovino/vitre',
     stacks: ['python', 'django', 'react', 'typescript', 'postgresql', 'docker'],
   },
+  {
+    id: 13,
+    name: 'Trato Feito',
+    description: 'Marketplace de freelas digitais com NestJS, Next.js e PostgreSQL. Clientes publicam projetos, freelancers enviam propostas com etapas, e o valor de cada etapa fica em custódia simulada até a entrega ser aprovada, num livro-razão cujas regras (soma zero, sem saldo negativo, sem edição) são garantidas pelo próprio banco. Chat em tempo real por WebSocket, avaliações duplo-cegas, busca em português sem acento e moderação com auditoria. 183 testes com Postgres real e Playwright, e demo de um clique com freelancers simulados que respondem.',
+    image: '/img/trato-feito.png',
+    imageAlt: 'Trato Feito',
+    liveUrl: 'https://tratofeito-project.vercel.app/',
+    repoUrl: 'https://github.com/matteoludovino/trato-feito',
+    stacks: ['nestjs', 'next', 'typescript', 'postgresql', 'prisma', 'docker'],
+  },
 ];
 
 export const projects = [...PROJECT_LIST].sort((a, b) => b.id - a.id);
