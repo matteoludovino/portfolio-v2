@@ -161,6 +161,16 @@ const PROJECT_LIST = [
     repoUrl: 'https://github.com/matteoludovino/trato-feito',
     stacks: ['nestjs', 'next', 'typescript', 'postgresql', 'prisma', 'docker'],
   },
+  {
+    id: 14,
+    name: 'FinancePro',
+    description: 'Finanças pessoais a partir do extrato do banco, com FastAPI, Next.js e PostgreSQL. Importa o CSV de qualquer banco (detecta codificação, separador e formato dos valores), não duplica lançamentos ao reimportar e normaliza os estabelecimentos. A categorização usa regras próprias, conhecimento embutido de comércios brasileiros e, no que sobra, sugestões de IA (Gemini) restritas a uma lista fixa de categorias, que só valem depois de aceitas. Cartão de crédito com faturas e parcelas projetadas, transferências entre contas, orçamentos e painel. Demo de um clique com seis meses de extratos fictícios.',
+    image: '/img/financepro.png',
+    imageAlt: 'FinancePro',
+    liveUrl: 'https://financepro-project.vercel.app/',
+    repoUrl: 'https://github.com/matteoludovino/FinancePro',
+    stacks: ['python', 'fastapi', 'next', 'typescript', 'postgresql', 'docker'],
+  },
 ];
 
 export const projects = [...PROJECT_LIST].sort((a, b) => b.id - a.id);
